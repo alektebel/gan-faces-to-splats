@@ -1,0 +1,12 @@
+# plus: torch + torchvision (CUDA build) and the Idol SDK, see README
+diffusers
+transformers
+accelerate
+safetensors
+huggingface_hub
+plyfile
+scipy
+pillow
+numpy
+click
+requests

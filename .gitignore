@@ -1,0 +1,14 @@
+.venv/
+idol-sdk/
+stylegan3/
+weights/
+splats/
+splats_bust/
+frames*/
+previews/
+faces_grid.jpg
+busts_grid.jpg
+*_turntable.mp4
+!assets/*.mp4
+*.log
+__pycache__/

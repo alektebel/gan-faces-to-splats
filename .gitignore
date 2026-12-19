@@ -12,3 +12,7 @@ busts_grid.jpg
 !assets/*.mp4
 *.log
 __pycache__/
+ict-facekit/
+fitted/*.obj
+fitted/*.blend*
+fitted/*_src.png
